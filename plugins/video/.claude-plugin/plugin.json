@@ -1,0 +1,11 @@
+{
+  "name": "video",
+  "description": "Video editing and animation skills by Gary Hsieh: short-form reels, jump cuts, captions, stylelog.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Gary Hsieh",
+    "url": "https://github.com/romanticamaj"
+  },
+  "repository": "https://github.com/romanticamaj/skills",
+  "license": "MIT"
+}

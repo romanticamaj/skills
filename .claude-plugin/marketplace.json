@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "romanticamaj",
+  "description": "Gary Hsieh's agent skills for video editing, music, voice / TTS and AI agents — install one plugin or all of them.",
+  "owner": {
+    "name": "Gary Hsieh",
+    "url": "https://github.com/romanticamaj"
+  },
+  "plugins": [
+    {
+      "name": "video",
+      "source": "./plugins/video",
+      "description": "Video editing and animation skills (short-form reels, jump cuts, captions, stylelog).",
+      "category": "video",
+      "tags": ["video-editing", "short-form", "captions"]
+    },
+    {
+      "name": "music",
+      "source": "./plugins/music",
+      "description": "Music generation and production skills.",
+      "category": "music",
+      "tags": ["music", "suno", "mastering"]
+    },
+    {
+      "name": "voice",
+      "source": "./plugins/voice",
+      "description": "Voice / TTS and speech skills.",
+      "category": "voice",
+      "tags": ["tts", "voice", "asr"]
+    },
+    {
+      "name": "agents",
+      "source": "./plugins/agents",
+      "description": "AI agent design, memory and workflow skills.",
+      "category": "agents",
+      "tags": ["ai-agents", "claude-code"]
+    }
+  ]
+}

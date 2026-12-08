@@ -1,0 +1,11 @@
+{
+  "name": "music",
+  "description": "Music generation and production skills by Gary Hsieh.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Gary Hsieh",
+    "url": "https://github.com/romanticamaj"
+  },
+  "repository": "https://github.com/romanticamaj/skills",
+  "license": "MIT"
+}

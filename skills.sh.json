@@ -1,0 +1,9 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "paths": [
+    "./plugins/video/skills",
+    "./plugins/music/skills",
+    "./plugins/voice/skills",
+    "./plugins/agents/skills"
+  ]
+}

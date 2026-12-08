@@ -1,0 +1,70 @@
+# romanticamaj/skills
+
+[English](README.md)
+
+**Gary Hsieh**（[@romanticamaj](https://github.com/romanticamaj)）的 agent skill，涵蓋影片剪輯、音樂、語音／TTS 與 AI agent。做成 **Claude Code plugin marketplace**，每個領域一個 plugin，只裝你需要的那一塊。
+
+> 🚧 **目前只有骨架。** 目錄架構已建好，skill 會一個一個加。
+
+屬於 [awesome-hub-gh](https://github.com/romanticamaj/awesome-hub-gh) 系列：Gary 依任務索引的開源 AI 工具清單。
+
+## Plugin
+
+| Plugin | 內容 | Skill 數 | 安裝 |
+|---|---|--:|---|
+| `video` | 短影音、跳剪、字幕、stylelog、音量檢查 | 0 — 即將加入 | `/plugin install video@romanticamaj` |
+| `music` | 音樂生成與製作 | 0 — 即將加入 | `/plugin install music@romanticamaj` |
+| `voice` | 語音／TTS 與語音辨識 | 0 — 即將加入 | `/plugin install voice@romanticamaj` |
+| `agents` | AI agent 設計、記憶與工作流程 | 0 — 即將加入 | `/plugin install agents@romanticamaj` |
+
+## 安裝
+
+**Claude Code**（marketplace，挑要的 plugin）：
+
+```text
+/plugin marketplace add romanticamaj/skills
+/plugin install video@romanticamaj
+```
+
+**skills CLI**（Claude Code、Codex、Cursor、OpenCode 等都能用，裝到目前的專案）：
+
+```bash
+npx skills add romanticamaj/skills
+```
+
+skill 放在 `plugins/<plugin>/skills/`。這些路徑已列在 [`skills.sh.json`](skills.sh.json)，CLI 會讀它，所以不用加額外參數。舊版 CLI 如果找不到，再加上 `--full-depth`。
+
+**OpenCode：** [`opencode.json`](opencode.json) 列出四個 `plugins/<plugin>/skills` 資料夾。這個 repo 是你的專案時會生效，或者把路徑複製到你自己的 `opencode.json`。
+
+## 目錄
+
+```text
+romanticamaj/skills
+├── .claude-plugin/
+│   └── marketplace.json        marketplace「romanticamaj」→ plugin：video、music、voice、agents
+├── plugins/
+│   ├── video/
+│   │   ├── .claude-plugin/plugin.json
+│   │   └── skills/             （空的，即將加入）
+│   ├── music/   … 同上
+│   ├── voice/   … 同上
+│   └── agents/  … 同上
+├── templates/
+│   └── SKILL.md                新 skill 的範本（不會被載入）
+├── skills.sh.json              skills CLI 的搜尋路徑
+├── opencode.json               OpenCode 的 skill 路徑
+├── CONTRIBUTING.md
+└── LICENSE                     MIT
+```
+
+## 撰寫規則
+
+- 一個 skill ＝ 一個資料夾 `plugins/<plugin>/skills/<skill-name>/`，裡面有 `SKILL.md`。
+- `SKILL.md` 開頭是 YAML frontmatter：`name`（與資料夾同名，小寫加連字號）和 `description`（做什麼＋什麼時候用）。
+- 旁邊可選：`scripts/`、`references/`、`assets/`。
+- 不要放私人路徑、客戶名稱、金鑰或媒體檔。
+- 詳見 [CONTRIBUTING.md](CONTRIBUTING.md) 與 [`templates/SKILL.md`](templates/SKILL.md)。
+
+## 授權
+
+[MIT](LICENSE)

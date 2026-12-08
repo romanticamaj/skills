@@ -1,0 +1,11 @@
+{
+  "name": "agents",
+  "description": "AI agent design, memory and workflow skills by Gary Hsieh.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Gary Hsieh",
+    "url": "https://github.com/romanticamaj"
+  },
+  "repository": "https://github.com/romanticamaj/skills",
+  "license": "MIT"
+}
