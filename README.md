@@ -50,7 +50,7 @@ romanticamaj/skills
 │   ├── voice/   … same
 │   └── agents/  … same
 ├── templates/
-│   └── SKILL.md                template for new skills (never loaded)
+│   └── SKILL.md.template       template for new skills (never loaded)
 ├── skills.sh.json              skills CLI discovery paths
 ├── opencode.json               OpenCode skill paths
 ├── CONTRIBUTING.md
@@ -63,7 +63,7 @@ romanticamaj/skills
 - `SKILL.md` starts with YAML frontmatter: `name` (same as the folder, lowercase kebab-case) and `description` (what it does + when to use it).
 - Optional beside it: `scripts/`, `references/`, `assets/`.
 - No private paths, client names, keys or media files.
-- See [CONTRIBUTING.md](CONTRIBUTING.md) and [`templates/SKILL.md`](templates/SKILL.md).
+- See [CONTRIBUTING.md](CONTRIBUTING.md) and [`templates/SKILL.md.template`](templates/SKILL.md.template).
 
 ## License
 

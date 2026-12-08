@@ -50,7 +50,7 @@ romanticamaj/skills
 │   ├── voice/   … 同上
 │   └── agents/  … 同上
 ├── templates/
-│   └── SKILL.md                新 skill 的範本（不會被載入）
+│   └── SKILL.md.template       新 skill 的範本（不會被載入）
 ├── skills.sh.json              skills CLI 的搜尋路徑
 ├── opencode.json               OpenCode 的 skill 路徑
 ├── CONTRIBUTING.md
@@ -63,7 +63,7 @@ romanticamaj/skills
 - `SKILL.md` 開頭是 YAML frontmatter：`name`（與資料夾同名，小寫加連字號）和 `description`（做什麼＋什麼時候用）。
 - 旁邊可選：`scripts/`、`references/`、`assets/`。
 - 不要放私人路徑、客戶名稱、金鑰或媒體檔。
-- 詳見 [CONTRIBUTING.md](CONTRIBUTING.md) 與 [`templates/SKILL.md`](templates/SKILL.md)。
+- 詳見 [CONTRIBUTING.md](CONTRIBUTING.md) 與 [`templates/SKILL.md.template`](templates/SKILL.md.template)。
 
 ## 授權
 

@@ -4,7 +4,7 @@
 
 Skills are added one at a time and reviewed by Gary. To propose one:
 
-1. Copy [`templates/SKILL.md`](templates/SKILL.md) to `plugins/<plugin>/skills/<skill-name>/SKILL.md`, where `<plugin>` is `video`, `music`, `voice` or `agents`.
+1. Copy [`templates/SKILL.md.template`](templates/SKILL.md.template) to `plugins/<plugin>/skills/<skill-name>/SKILL.md`, where `<plugin>` is `video`, `music`, `voice` or `agents`.
 2. Frontmatter (required):
    ```yaml
    ---
@@ -27,7 +27,7 @@ Skills are added one at a time and reviewed by Gary. To propose one:
 
 skill 一個一個加，由 Gary 審核。要新增：
 
-1. 把 [`templates/SKILL.md`](templates/SKILL.md) 複製到 `plugins/<plugin>/skills/<skill-name>/SKILL.md`，`<plugin>` 是 `video`、`music`、`voice` 或 `agents`。
+1. 把 [`templates/SKILL.md.template`](templates/SKILL.md.template) 複製到 `plugins/<plugin>/skills/<skill-name>/SKILL.md`，`<plugin>` 是 `video`、`music`、`voice` 或 `agents`。
 2. 必填 frontmatter：
    ```yaml
    ---

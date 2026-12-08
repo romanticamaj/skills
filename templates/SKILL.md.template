@@ -26,5 +26,5 @@ Optional folders next to SKILL.md:
   references/   longer guides loaded only when needed
   assets/       templates, images, starter files
 Rules: `name` = folder name, lowercase kebab-case. No private paths, client names, keys or media.
-Copy this file to plugins/<plugin>/skills/<skill-name>/SKILL.md — files under templates/ are never loaded.
+Copy this file (SKILL.md.template) to plugins/<plugin>/skills/<skill-name>/SKILL.md — files under templates/ are never loaded.
 -->
