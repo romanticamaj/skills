@@ -2,7 +2,7 @@
 
 [繁體中文](README.zh-TW.md)
 
-Agent skills by **Gary Hsieh** ([@romanticamaj](https://github.com/romanticamaj)) for video editing, music, voice / TTS and AI agents — packaged as a **Claude Code plugin marketplace** with one plugin per domain, so you can install only the part you need.
+Agent skills by **Gary Hsieh** ([@romanticamaj](https://github.com/romanticamaj)) for video editing, music, voice / TTS and end-to-end workflows — packaged as a **Claude Code plugin marketplace** with one plugin per domain, so you can install only the part you need.
 
 > 🚧 **Status: skeleton only.** The structure is in place; skills are being added one at a time.
 
@@ -15,7 +15,14 @@ Part of the [awesome-hub-gh](https://github.com/romanticamaj/awesome-hub-gh) fam
 | `video` | Short-form reels, jump cuts, captions, stylelog, loudness checks | 0 — coming soon | `/plugin install video@romanticamaj` |
 | `music` | Music generation and production | 0 — coming soon | `/plugin install music@romanticamaj` |
 | `voice` | Voice / TTS and speech | 0 — coming soon | `/plugin install voice@romanticamaj` |
-| `agents` | AI agent design, memory and workflows | 0 — coming soon | `/plugin install agents@romanticamaj` |
+| `workflows` | End-to-end flows that produce a finished piece of work (e.g. a slide-deck workflow), using video / music / voice skills | 0 — coming soon | `/plugin install workflows@romanticamaj` |
+
+## Two layers: capabilities and workflows
+
+| Layer | Plugins | What goes in |
+|---|---|---|
+| **Capability** | `video`, `music`, `voice` | One skill does one job well: jump cuts, captions, loudness checks, mastering, TTS. |
+| **Workflow** | `workflows` | One skill takes a piece of work from start to finished deliverable (e.g. a slide deck, a short-form video end to end). It lays out the steps and calls the capability skills it needs, so it can span video, music and voice without belonging to any one of them. |
 
 ## Install
 
@@ -41,14 +48,14 @@ The skills live under `plugins/<plugin>/skills/`. They are listed as extra disco
 ```text
 romanticamaj/skills
 ├── .claude-plugin/
-│   └── marketplace.json        marketplace "romanticamaj" → plugins video, music, voice, agents
+│   └── marketplace.json        marketplace "romanticamaj" → plugins video, music, voice, workflows
 ├── plugins/
 │   ├── video/
 │   │   ├── .claude-plugin/plugin.json
 │   │   └── skills/             (empty — coming soon)
 │   ├── music/   … same
 │   ├── voice/   … same
-│   └── agents/  … same
+│   └── workflows/  … same
 ├── templates/
 │   └── SKILL.md.template       template for new skills (never loaded)
 ├── skills.sh.json              skills CLI discovery paths
@@ -63,6 +70,7 @@ romanticamaj/skills
 - `SKILL.md` starts with YAML frontmatter: `name` (same as the folder, lowercase kebab-case) and `description` (what it does + when to use it).
 - Optional beside it: `scripts/`, `references/`, `assets/`.
 - No private paths, client names, keys or media files.
+- A workflow skill lives in `plugins/workflows/skills/<skill-name>/` and names the capability skills it uses by skill name (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 - See [CONTRIBUTING.md](CONTRIBUTING.md) and [`templates/SKILL.md.template`](templates/SKILL.md.template).
 
 ## License

@@ -4,7 +4,18 @@
 
 Skills are added one at a time and reviewed by Gary. To propose one:
 
-1. Copy [`templates/SKILL.md.template`](templates/SKILL.md.template) to `plugins/<plugin>/skills/<skill-name>/SKILL.md`, where `<plugin>` is `video`, `music`, `voice` or `agents`.
+1. Copy [`templates/SKILL.md.template`](templates/SKILL.md.template) to `plugins/<plugin>/skills/<skill-name>/SKILL.md`, where `<plugin>` is `video`, `music`, `voice` or `workflows`.
+   - **Capability skill** (does one job: jump cut, captions, mastering, TTS) → `video`, `music` or `voice`.
+   - **Workflow skill** (takes a piece of work from start to finished deliverable, e.g. a slide-deck workflow) → `workflows`.
+
+   **How a workflow references capability skills:** list them by skill name in a "Uses" section of the workflow's `SKILL.md`, with the plugin they live in, e.g.
+   ```markdown
+   ## Uses
+   - `jump-cut` (video) — …
+   - `loudness-check` (video) — …
+   - `tts-narration` (voice) — …
+   ```
+   Call them by name rather than copying their content, and don't use relative paths into other plugin folders (Claude Code plugins are installed separately). If a workflow needs a capability skill, say so in its `description`, so users install that plugin too (e.g. `/plugin install video@romanticamaj`).
 2. Frontmatter (required):
    ```yaml
    ---
@@ -27,7 +38,18 @@ Skills are added one at a time and reviewed by Gary. To propose one:
 
 skill 一個一個加，由 Gary 審核。要新增：
 
-1. 把 [`templates/SKILL.md.template`](templates/SKILL.md.template) 複製到 `plugins/<plugin>/skills/<skill-name>/SKILL.md`，`<plugin>` 是 `video`、`music`、`voice` 或 `agents`。
+1. 把 [`templates/SKILL.md.template`](templates/SKILL.md.template) 複製到 `plugins/<plugin>/skills/<skill-name>/SKILL.md`，`<plugin>` 是 `video`、`music`、`voice` 或 `workflows`。
+   - **能力 skill**（做好一件事：跳剪、字幕、母帶、TTS）→ `video`、`music` 或 `voice`。
+   - **流程 skill**（從開始到完成一個作品，例如投影片流程）→ `workflows`。
+
+   **流程怎麼引用能力 skill：** 在流程的 `SKILL.md` 加一段「Uses」，用 skill 名稱列出，並註明所在 plugin，例如：
+   ```markdown
+   ## Uses
+   - `jump-cut` (video) — …
+   - `loudness-check` (video) — …
+   - `tts-narration` (voice) — …
+   ```
+   用名稱呼叫，不要複製內容，也不要用相對路徑連到其他 plugin 資料夾（Claude Code 的 plugin 是分開安裝的）。流程需要某個能力 skill 時，在 `description` 寫明，使用者才知道要一起裝那個 plugin（例如 `/plugin install video@romanticamaj`）。
 2. 必填 frontmatter：
    ```yaml
    ---
