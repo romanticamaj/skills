@@ -1,7 +1,7 @@
 {
   "name": "workflows",
   "description": "End-to-end workflow skills by Gary Hsieh that produce a finished piece of work (e.g. a slide-deck workflow), orchestrating video, music and voice capability skills.",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": {
     "name": "Gary Hsieh",
     "url": "https://github.com/romanticamaj"

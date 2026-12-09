@@ -15,7 +15,7 @@ Part of the [awesome-hub-gh](https://github.com/romanticamaj/awesome-hub-gh) fam
 | `video` | Short-form reels, jump cuts, captions, stylelog, loudness checks | 0 — coming soon | `/plugin install video@romanticamaj` |
 | `music` | Music generation and production | 0 — coming soon | `/plugin install music@romanticamaj` |
 | `voice` | Voice / TTS and speech | 0 — coming soon | `/plugin install voice@romanticamaj` |
-| `workflows` | End-to-end flows that produce a finished piece of work (e.g. a slide-deck workflow), using video / music / voice skills | 0 — coming soon | `/plugin install workflows@romanticamaj` |
+| `workflows` | End-to-end flows that produce a finished piece of work (e.g. a slide-deck workflow), using video / music / voice skills | 1 — `github-repo-audit` | `/plugin install workflows@romanticamaj` |
 
 ## Two layers: capabilities and workflows
 
