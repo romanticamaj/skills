@@ -4,7 +4,7 @@
 
 Agent skills by **Gary Hsieh** ([@romanticamaj](https://github.com/romanticamaj)) for video editing, music, voice / TTS and end-to-end workflows — packaged as a **Claude Code plugin marketplace** with one plugin per domain, so you can install only the part you need.
 
-> 🚧 **Status: skeleton only.** The structure is in place; skills are being added one at a time.
+> 🚧 **Status: first skill added.** `social-media-consult` is in `workflows`; the other plugins are still skeleton only, with skills being added one at a time.
 
 Part of the [awesome-hub-gh](https://github.com/romanticamaj/awesome-hub-gh) family — Gary's task-indexed lists of open-source AI tools.
 
@@ -15,7 +15,7 @@ Part of the [awesome-hub-gh](https://github.com/romanticamaj/awesome-hub-gh) fam
 | `video` | Short-form reels, jump cuts, captions, stylelog, loudness checks | 0 — coming soon | `/plugin install video@romanticamaj` |
 | `music` | Music generation and production | 0 — coming soon | `/plugin install music@romanticamaj` |
 | `voice` | Voice / TTS and speech | 0 — coming soon | `/plugin install voice@romanticamaj` |
-| `workflows` | End-to-end flows that produce a finished piece of work (e.g. a slide-deck workflow), using video / music / voice skills | 0 — coming soon | `/plugin install workflows@romanticamaj` |
+| `workflows` | End-to-end flows that produce a finished piece of work (e.g. a slide-deck workflow), using video / music / voice skills | 1 — `social-media-consult` | `/plugin install workflows@romanticamaj` |
 
 ## Two layers: capabilities and workflows
 
@@ -55,7 +55,7 @@ romanticamaj/skills
 │   │   └── skills/             (empty — coming soon)
 │   ├── music/   … same
 │   ├── voice/   … same
-│   └── workflows/  … same
+│   └── workflows/  … same, skills: social-media-consult
 ├── templates/
 │   └── SKILL.md.template       template for new skills (never loaded)
 ├── skills.sh.json              skills CLI discovery paths

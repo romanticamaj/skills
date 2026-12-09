@@ -4,7 +4,7 @@
 
 **Gary Hsieh**（[@romanticamaj](https://github.com/romanticamaj)）的 agent skill，涵蓋影片剪輯、音樂、語音／TTS，以及從頭到尾的作品流程（workflows）。做成 **Claude Code plugin marketplace**，每個領域一個 plugin，只裝你需要的那一塊。
 
-> 🚧 **目前只有骨架。** 目錄架構已建好，skill 會一個一個加。
+> 🚧 **第一個 skill 已加入。** `social-media-consult` 在 `workflows`；其他 plugin 目前還是骨架，skill 會一個一個加。
 
 屬於 [awesome-hub-gh](https://github.com/romanticamaj/awesome-hub-gh) 系列：Gary 依任務索引的開源 AI 工具清單。
 
@@ -15,7 +15,7 @@
 | `video` | 短影音、跳剪、字幕、stylelog、音量檢查 | 0 — 即將加入 | `/plugin install video@romanticamaj` |
 | `music` | 音樂生成與製作 | 0 — 即將加入 | `/plugin install music@romanticamaj` |
 | `voice` | 語音／TTS 與語音辨識 | 0 — 即將加入 | `/plugin install voice@romanticamaj` |
-| `workflows` | 從頭到尾做出一個成品的流程（例如投影片流程），會叫用 video／music／voice 的 skill | 0 — 即將加入 | `/plugin install workflows@romanticamaj` |
+| `workflows` | 從頭到尾做出一個成品的流程（例如投影片流程），會叫用 video／music／voice 的 skill | 1 — `social-media-consult` | `/plugin install workflows@romanticamaj` |
 
 ## 兩層：能力與流程
 
@@ -55,7 +55,7 @@ romanticamaj/skills
 │   │   └── skills/             （空的，即將加入）
 │   ├── music/   … 同上
 │   ├── voice/   … 同上
-│   └── workflows/  … 同上
+│   └── workflows/  … 同上，skills：social-media-consult
 ├── templates/
 │   └── SKILL.md.template       新 skill 的範本（不會被載入）
 ├── skills.sh.json              skills CLI 的搜尋路徑
