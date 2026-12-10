@@ -66,7 +66,7 @@
 - Create: `~/.claude/skills/expression-coach/tests/fixtures/bad-landing.md`
 - Create: `~/.claude/skills/expression-coach/tests/fixtures/bad-data-slide.md`
 - Create: `~/.claude/skills/expression-coach/tests/VERIFY.md`
-- Existing: `DESIGN.md`, `PLAN.md`（已存在，一併納入首次 commit）
+- Existing: `DESIGN.md`, `docs/PLAN.md`（已存在，一併納入首次 commit）
 
 **Interfaces:**
 - Consumes: 無（第一個 task）
@@ -90,7 +90,7 @@ medium: copy
 source: 合成範例（親子出遊類）
 ---
 
-【親子出遊趣正式上線！】
+【範例親子遊正式上線！】
 
 我們是一群熱愛家庭的夥伴，深耕親子旅遊領域超過五年，
 致力於打造全方位的親子出遊解決方案。
