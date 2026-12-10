@@ -4,6 +4,7 @@
     "./plugins/video/skills",
     "./plugins/music/skills",
     "./plugins/voice/skills",
+    "./plugins/writing/skills",
     "./plugins/workflows/skills"
   ]
 }

@@ -4,8 +4,8 @@
 
 Skills are added one at a time and reviewed by Gary. To propose one:
 
-1. Copy [`templates/SKILL.md.template`](templates/SKILL.md.template) to `plugins/<plugin>/skills/<skill-name>/SKILL.md`, where `<plugin>` is `video`, `music`, `voice` or `workflows`.
-   - **Capability skill** (does one job: jump cut, captions, mastering, TTS) → `video`, `music` or `voice`.
+1. Copy [`templates/SKILL.md.template`](templates/SKILL.md.template) to `plugins/<plugin>/skills/<skill-name>/SKILL.md`, where `<plugin>` is `video`, `music`, `voice`, `writing` or `workflows`.
+   - **Capability skill** (does one job: jump cut, captions, mastering, TTS) → `video`, `music`, `voice` or `writing`.
    - **Workflow skill** (takes a piece of work from start to finished deliverable, e.g. a slide-deck workflow) → `workflows`.
 
    **How a workflow references capability skills:** list them by skill name in a "Uses" section of the workflow's `SKILL.md`, with the plugin they live in, e.g.
@@ -38,8 +38,8 @@ Skills are added one at a time and reviewed by Gary. To propose one:
 
 skill 一個一個加，由 Gary 審核。要新增：
 
-1. 把 [`templates/SKILL.md.template`](templates/SKILL.md.template) 複製到 `plugins/<plugin>/skills/<skill-name>/SKILL.md`，`<plugin>` 是 `video`、`music`、`voice` 或 `workflows`。
-   - **能力 skill**（做好一件事：跳剪、字幕、母帶、TTS）→ `video`、`music` 或 `voice`。
+1. 把 [`templates/SKILL.md.template`](templates/SKILL.md.template) 複製到 `plugins/<plugin>/skills/<skill-name>/SKILL.md`，`<plugin>` 是 `video`、`music`、`voice`、`writing` 或 `workflows`。
+   - **能力 skill**（做好一件事：跳剪、字幕、母帶、TTS）→ `video`、`music`、`voice` 或 `writing`。
    - **流程 skill**（從開始到完成一個作品，例如投影片流程）→ `workflows`。
 
    **流程怎麼引用能力 skill：** 在流程的 `SKILL.md` 加一段「Uses」，用 skill 名稱列出，並註明所在 plugin，例如：

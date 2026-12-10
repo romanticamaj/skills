@@ -1,0 +1,38 @@
+# expression-coach 教練註冊表
+#
+# role: core  — 提供五層脊椎。有且只有一位。
+# role: lens  — 在自己 covers 的層「追加」判準，不覆寫脊椎。
+#
+# 加一位 lens 教練 = 加一個條目 + 一個 references/coaches/*.md，
+# 不必改 SKILL.md——執行流程步驟 6 會無條件讀這份檔案，步驟 7
+# 依結果查詢 covers 包含該層、enabled: true 的 lens 教練並載入其判準檔。
+
+coaches:
+  - id: duarte
+    name: Nancy Duarte
+    enabled: true
+    role: core
+    file: references/coaches/duarte.md
+    covers: [L0, L1, L2, L3, L4]
+
+# 未來插槽範例（YAML 註解，解析器不會讀取；要啟用時取消註解、依需要調整 covers/file）
+#  - id: heath
+#    name: Chip & Dan Heath
+#    enabled: false
+#    role: lens
+#    file: references/coaches/heath.md
+#    covers: [L3]            # SUCCESs 黏著度
+#
+#  - id: cialdini
+#    name: Robert Cialdini
+#    enabled: false
+#    role: lens
+#    file: references/coaches/cialdini.md
+#    covers: [L0, L1]        # 說服六原則
+#
+#  - id: swd
+#    name: Cole Nussbaumer Knaflic
+#    enabled: false
+#    role: lens
+#    file: references/coaches/swd.md
+#    covers: [L4]            # Storytelling with Data

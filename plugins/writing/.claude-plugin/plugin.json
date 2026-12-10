@@ -1,0 +1,11 @@
+{
+  "name": "writing",
+  "description": "Writing and persuasion skills by Gary Hsieh — diagnose copy, landing pages, decks and data slides with a five-layer lens and get copy-paste rewrites (expression-coach).",
+  "version": "0.1.0",
+  "author": {
+    "name": "Gary Hsieh",
+    "url": "https://github.com/romanticamaj"
+  },
+  "repository": "https://github.com/romanticamaj/skills",
+  "license": "MIT"
+}

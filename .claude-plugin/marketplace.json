@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "romanticamaj",
-  "description": "Gary Hsieh's agent skills for video editing, music, voice / TTS, and end-to-end workflows — install one plugin or all of them.",
+  "description": "Gary Hsieh's agent skills for video editing, music, voice / TTS, writing, and end-to-end workflows — install one plugin or all of them.",
   "owner": {
     "name": "Gary Hsieh",
     "url": "https://github.com/romanticamaj"
@@ -27,6 +27,13 @@
       "description": "Voice / TTS and speech skills.",
       "category": "voice",
       "tags": ["tts", "voice", "asr"]
+    },
+    {
+      "name": "writing",
+      "source": "./plugins/writing",
+      "description": "Writing and persuasion skills (diagnose and rewrite copy, landing pages, decks, data slides).",
+      "category": "writing",
+      "tags": ["writing", "copywriting", "presentation"]
     },
     {
       "name": "workflows",

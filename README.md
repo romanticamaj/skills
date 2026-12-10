@@ -2,7 +2,7 @@
 
 [繁體中文](README.zh-TW.md)
 
-Agent skills by **Gary Hsieh** ([@romanticamaj](https://github.com/romanticamaj)) for video editing, music, voice / TTS and end-to-end workflows — packaged as a **Claude Code plugin marketplace** with one plugin per domain, so you can install only the part you need.
+Agent skills by **Gary Hsieh** ([@romanticamaj](https://github.com/romanticamaj)) for video editing, music, voice / TTS, writing and end-to-end workflows — packaged as a **Claude Code plugin marketplace** with one plugin per domain, so you can install only the part you need.
 
 > 🚧 **Status: skeleton only.** The structure is in place; skills are being added one at a time.
 
@@ -15,13 +15,14 @@ Part of the [awesome-hub-gh](https://github.com/romanticamaj/awesome-hub-gh) fam
 | `video` | Short-form reels, jump cuts, captions, stylelog, loudness checks | 0 — coming soon | `/plugin install video@romanticamaj` |
 | `music` | Music generation and production | 0 — coming soon | `/plugin install music@romanticamaj` |
 | `voice` | Voice / TTS and speech | 0 — coming soon | `/plugin install voice@romanticamaj` |
+| `writing` | Writing and persuasion: diagnose copy, landing pages, decks and data slides | 1 — `expression-coach` | `/plugin install writing@romanticamaj` |
 | `workflows` | End-to-end flows that produce a finished piece of work (e.g. a slide-deck workflow), using video / music / voice skills | 1 — `github-repo-audit` | `/plugin install workflows@romanticamaj` |
 
 ## Two layers: capabilities and workflows
 
 | Layer | Plugins | What goes in |
 |---|---|---|
-| **Capability** | `video`, `music`, `voice` | One skill does one job well: jump cuts, captions, loudness checks, mastering, TTS. |
+| **Capability** | `video`, `music`, `voice`, `writing` | One skill does one job well: jump cuts, captions, loudness checks, mastering, TTS. |
 | **Workflow** | `workflows` | One skill takes a piece of work from start to finished deliverable (e.g. a slide deck, a short-form video end to end). It lays out the steps and calls the capability skills it needs, so it can span video, music and voice without belonging to any one of them. |
 
 ## Install
@@ -41,20 +42,21 @@ npx skills add romanticamaj/skills
 
 The skills live under `plugins/<plugin>/skills/`. They are listed as extra discovery paths in [`skills.sh.json`](skills.sh.json), which the CLI reads — so no extra flag is needed. If an older CLI version finds nothing, add `--full-depth`.
 
-**OpenCode:** [`opencode.json`](opencode.json) lists the four `plugins/<plugin>/skills` folders. It takes effect when this repo is your project (or you copy the paths into your own `opencode.json`).
+**OpenCode:** [`opencode.json`](opencode.json) lists the five `plugins/<plugin>/skills` folders. It takes effect when this repo is your project (or you copy the paths into your own `opencode.json`).
 
 ## Layout
 
 ```text
 romanticamaj/skills
 ├── .claude-plugin/
-│   └── marketplace.json        marketplace "romanticamaj" → plugins video, music, voice, workflows
+│   └── marketplace.json        marketplace "romanticamaj" → plugins video, music, voice, writing, workflows
 ├── plugins/
 │   ├── video/
 │   │   ├── .claude-plugin/plugin.json
 │   │   └── skills/             (empty — coming soon)
 │   ├── music/   … same
 │   ├── voice/   … same
+│   ├── writing/ … same (skills/expression-coach)
 │   └── workflows/  … same
 ├── templates/
 │   └── SKILL.md.template       template for new skills (never loaded)
