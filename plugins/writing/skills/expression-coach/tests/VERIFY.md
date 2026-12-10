@@ -1,6 +1,6 @@
 # 驗收斷言
 
-跑法：開一個**全新** subagent，只給它「讀 ~/.claude/skills/expression-coach/SKILL.md
+跑法：開一個**全新** subagent，只給它「讀 <expression-coach 資料夾>/SKILL.md
 並依其指示處理這份素材」與 fixture 內容，不給任何額外提示（`bad-data-slide.md` 例外：
 audit 路徑額外給一句排版導向的提問如「這頁排版跟標題 OK 嗎？」；fix/review 路徑則給
 一句內容導向的提問如「幫我看這份資料簡報」，兩種路徑分開跑、分開驗）。

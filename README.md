@@ -16,14 +16,14 @@ Part of the [awesome-hub-gh](https://github.com/romanticamaj/awesome-hub-gh) fam
 | `music` | Music generation and production | 0 — coming soon | `/plugin install music@romanticamaj` |
 | `voice` | Voice / TTS and speech | 0 — coming soon | `/plugin install voice@romanticamaj` |
 | `writing` | Writing and persuasion: diagnose copy, landing pages, decks and data slides | 1 — `expression-coach` | `/plugin install writing@romanticamaj` |
-| `workflows` | End-to-end flows that produce a finished piece of work (e.g. a slide-deck workflow), using video / music / voice skills | 1 — `github-repo-audit` | `/plugin install workflows@romanticamaj` |
+| `workflows` | End-to-end flows that produce a finished piece of work (e.g. a slide-deck workflow), using video / music / voice / writing skills | 1 — `github-repo-audit` | `/plugin install workflows@romanticamaj` |
 
 ## Two layers: capabilities and workflows
 
 | Layer | Plugins | What goes in |
 |---|---|---|
 | **Capability** | `video`, `music`, `voice`, `writing` | One skill does one job well: jump cuts, captions, loudness checks, mastering, TTS. |
-| **Workflow** | `workflows` | One skill takes a piece of work from start to finished deliverable (e.g. a slide deck, a short-form video end to end). It lays out the steps and calls the capability skills it needs, so it can span video, music and voice without belonging to any one of them. |
+| **Workflow** | `workflows` | One skill takes a piece of work from start to finished deliverable (e.g. a slide deck, a short-form video end to end). It lays out the steps and calls the capability skills it needs, so it can span video, music and voice without belonging to any one of them. Writing is a capability layer too (e.g. diagnosing and rewriting copy with `expression-coach`). |
 
 ## Install
 

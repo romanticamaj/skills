@@ -1,5 +1,7 @@
 # expression-coach Implementation Plan
 
+> **路徑說明：** 本文件內的 `~/.claude/skills/expression-coach` 是搬家前的舊位置（獨立 repo 時代），
+> 現在對應本資料夾（`plugins/writing/skills/expression-coach/`）。`.superpowers/sdd/` 報告未隨搬家保留。
 > **狀態：歷史文件，已執行完畢。** 本文件是實作前寫的計畫，八個 task 全部執行完成
 > （分支 `build/expression-coach-v1`）。執行過程中累積的 17 條裁決（記錄在
 > `.superpowers/sdd/PLAN/task-*-report.md`）使本文件多處內容——步驟編號、fixture

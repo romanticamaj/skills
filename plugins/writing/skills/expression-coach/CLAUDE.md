@@ -2,15 +2,15 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-## 這個 repo 不是程式，是一份「會被執行的規格」
+## 這個 skill 資料夾不是程式，是一份「會被執行的規格」
 
-沒有 build、沒有 lint、沒有 test runner，也不會有。全部 1137 行都是 Markdown 與一個 YAML。
+沒有 build、沒有 lint、沒有 test runner，也不會有。全部都是 Markdown 與一個 YAML。
 
 **執行環境是 Claude agent 本身**：使用者觸發 skill 時，`SKILL.md` 被完整注入 context，agent 照著它的〈執行流程〉11 個編號步驟跑，過程中按需載入其他檔案。所以這裡的「一行程式碼」就是「一句指令」，而**改一句話等於改行為**。
 
 推論：任何「讀起來對」的修改都不算數，只有「一個不知情的 agent 照著跑會做對」才算。見下方〈驗證〉。
 
-## 驗證（等同於這個 repo 的測試）
+## 驗證（等同於這個 skill 的測試）
 
 **唯一有效的驗證方式是派一個全新的 subagent 去跑 fixture。** 不能自己讀檔案判斷有沒有改好——這是這個專案付出最高代價學到的事：教練註冊表的接線曾經連續兩位獨立 reviewer 讀同一段文字都判「已接上」，而功能測試連續三次判「沒接上」。讀者把「機制已接上」讀成保證，執行者把「這一步不會多載入」讀成許可。
 

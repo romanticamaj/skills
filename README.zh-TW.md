@@ -16,7 +16,7 @@
 | `music` | 音樂生成與製作 | 0 — 即將加入 | `/plugin install music@romanticamaj` |
 | `voice` | 語音／TTS 與語音辨識 | 0 — 即將加入 | `/plugin install voice@romanticamaj` |
 | `writing` | 寫作與說服：診斷文案、landing page、簡報與資料頁 | 1 — `expression-coach` | `/plugin install writing@romanticamaj` |
-| `workflows` | 從頭到尾做出一個成品的流程（例如投影片流程），會叫用 video／music／voice 的 skill | 1 — `github-repo-audit` | `/plugin install workflows@romanticamaj` |
+| `workflows` | 從頭到尾做出一個成品的流程（例如投影片流程），會叫用 video／music／voice／writing 的 skill | 1 — `github-repo-audit` | `/plugin install workflows@romanticamaj` |
 
 ## 兩層：能力與流程
 
